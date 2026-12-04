@@ -4,6 +4,5 @@ export default defineContentScript({
   runAt: "document_end",
   main() {
     const title = document.querySelector("title");
-    console.log("Hello!", title);
   },
 });

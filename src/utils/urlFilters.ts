@@ -7,7 +7,7 @@ const EXCLUDED_PATTERNS = [
   ".css",
   ".ico",
   "f=pbf",
-  "/query",
+  // "/query", // not sure, need to test this flag more
   "/MapServer/tile",
   "/MapServer/legend",
   "/attachments/",
